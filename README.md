@@ -3,7 +3,7 @@
 <p>
 
 <p align="center" text-align="center" width="100px">
-   Hey My name is Thierrir Alencar and i'm a fullstack developer, Game Designer and Artificial Inteligence Researcher
+   Hey My name is Thierrir Alencar and i'm a fullstack developer, Game Designer, Cybersecurity Engineer and Machine Learning Researcher
 </p>
 
 
